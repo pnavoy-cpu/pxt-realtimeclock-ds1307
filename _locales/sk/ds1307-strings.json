@@ -1,0 +1,14 @@
+{
+  "RTC_DS1307.DateTime|block": "Nastaviť rok %year| mesiac %month| deň %day| hodinu %hour| minútu %minute| sekundu %second",
+  "RTC_DS1307.TimeType.DAY|block": "deň",
+  "RTC_DS1307.TimeType.HOUR|block": "hodina",
+  "RTC_DS1307.TimeType.MINUTE|block": "minúta",
+  "RTC_DS1307.TimeType.MONTH|block": "mesiac",
+  "RTC_DS1307.TimeType.SECOND|block": "sekunda",
+  "RTC_DS1307.TimeType.YEAR|block": "rok",
+  "RTC_DS1307.getTime|block": "%data",
+  "RTC_DS1307.getWeekday|block": "deň v týždni",
+  "RTC_DS1307.setTime|block": "Nastaviť %datatype |na hodnotu %data",
+  "RTC_DS1307|block": "Hodiny reálneho času DS1307",
+  "{id:category}RTC_DS1307": "Hodiny reálneho času"
+}
