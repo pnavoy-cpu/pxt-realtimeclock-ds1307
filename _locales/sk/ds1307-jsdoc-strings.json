@@ -1,0 +1,13 @@
+{
+  "RTC_DS1307": "Rozšírenie na ovládanie modulu hodín reálneho času DS1307 pomocou micro:bitu.",
+  "RTC_DS1307.DateTime": "Nastaví dátum a čas modulu DS1307.",
+  "RTC_DS1307.DateTime|param|day": "Deň v mesiaci, napríklad 17.",
+  "RTC_DS1307.DateTime|param|hour": "Hodina v 24-hodinovom formáte, napríklad 12.",
+  "RTC_DS1307.DateTime|param|minute": "Minúta, napríklad 31.",
+  "RTC_DS1307.DateTime|param|month": "Mesiac v rozsahu 1 až 12, napríklad 1.",
+  "RTC_DS1307.DateTime|param|second": "Sekunda v rozsahu 0 až 59, napríklad 19.",
+  "RTC_DS1307.DateTime|param|year": "Rok, napríklad 2026.",
+  "RTC_DS1307.getTime": "Získa aktuálnu hodnotu vybranej časovej zložky z modulu DS1307.",
+  "RTC_DS1307.getWeekday": "Získa deň v týždni. Návratová hodnota: 0 – nedeľa, 1 – pondelok, 2 – utorok, 3 – streda, 4 – štvrtok, 5 – piatok, 6 – sobota.",
+  "RTC_DS1307.setTime": "Nastaví zvolenú časovú zložku modulu DS1307."
+}
